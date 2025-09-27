@@ -1,0 +1,235 @@
+# LoL Data Coach - Git Ignore
+# Professional League of Legends coaching analytics tool
+
+# ===========================================
+# 🔒 SECURITY - Never commit these files
+# ===========================================
+# API Keys and secrets
+*.key
+.env
+.env.local
+.env.production
+secrets.txt
+config.json
+credentials.json
+
+# Riot API keys
+RIOT_API_KEY
+riot_api_key.txt
+
+# ===========================================
+# 📊 DATA FILES - Large generated files
+# ===========================================
+# CSV outputs (can be large)
+*.csv
+*_complete_data.csv
+*_events.csv
+*_analysis.csv
+
+# Cache directories
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data analysis outputs
+data/
+exports/
+reports/
+output/
+results/
+
+# ===========================================
+# 🐍 PYTHON SPECIFIC
+# ===========================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ===========================================
+# 🖥️ IDE AND EDITOR FILES
+# ===========================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ===========================================
+# 📱 TERMUX SPECIFIC
+# ===========================================
+# Termux temp files
+/data/data/com.termux/files/usr/tmp/
+*.tmp
+
+# ===========================================
+# 🖼️ MEDIA AND ASSETS
+# ===========================================
+# Images and videos (unless specifically needed)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.avi
+
+# But keep essential assets (use ! to unignore)
+!assets/logo.png
+!docs/images/
+!examples/
+
+# ===========================================
+# 📋 LOGS AND DEBUGGING
+# ===========================================
+# Log files
+*.log
+logs/
+debug.log
+error.log
+access.log
+
+# Debug files
+debug/
+.debug/
+
+# ===========================================
+# 📚 DOCUMENTATION BUILD
+# ===========================================
+# Sphinx documentation
+docs/_build/
+docs/.doctrees/
+
+# MkDocs documentation
+/site
+
+# ===========================================
+# 🧪 TESTING
+# ===========================================
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ===========================================
+# 💾 BACKUP AND TEMP FILES
+# ===========================================
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# ===========================================
+# 🌐 OS SPECIFIC
+# ===========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ===========================================
+# 📦 DEPENDENCIES
+# ===========================================
+# Node modules (if any frontend tools are added)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================================
+# 🚀 DEPLOYMENT
+# ===========================================
+# Docker
+.dockerignore
+Dockerfile.local
+
+# Kubernetes
+*.yaml.local
+*.yml.local
+
+# ===========================================
+# 📈 ANALYTICS & REPORTING
+# ===========================================
+# Large analysis files
+*.xlsx
+*.xlsm
+analysis_*.json
+
+# But keep example files
+!examples/*.csv
+!examples/*.json
